@@ -1,9 +1,9 @@
-# Gravity Controller
+# 👾Gravity Controller👾
 
 ## 제출용 :page_facing_up:
 * [Project Proposal][projectProposal]
 * [스프린트 1 계획 회의 보고서][sprint1Report]
-## 대외비 :page_with_curl:
+## 대외비 :warning:
 * [Class Diagram][classDiagram]
 * [Parameter][parameter]
 
