@@ -17,12 +17,12 @@ class PlayerMovement
     PlayerMovement : -MovePlayer()
     PlayerMovement : -Jump()
 class PlayerController
-		PlayerController : +OnHit()
-		PlayerController : +PlayerMovement
+    PlayerController : +OnHit()
+    PlayerController : +PlayerMovement
 		
 class EnemyController
-		EnemyController: +int health
-		EnemyController : +OnHit()
+    EnemyController: +int health
+    EnemyController : +OnHit()
 		
 %%class GameManager
 		
