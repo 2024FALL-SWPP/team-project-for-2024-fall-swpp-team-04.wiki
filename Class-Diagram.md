@@ -8,9 +8,9 @@ private으로 정의된 field와 초기화/할당만을 위해 public으로 설�
 ```mermaid
 classDiagram
 class Player_Object
-class EnemyWalk_Object
-class EnemyFly_Object
-class EnemyTurret_Object
+class WalkingEnemy_Object
+class FlyingEnemy_Object
+class TurretEnemy_Object
 class PlayerMovement
     PlayerMovement : -HandleInput()
     PlayerMovement : -SpeedControl()
@@ -31,18 +31,18 @@ class Spawner_Object
 Player_Object <|-- PlayerController
 Player_Object <|-- PlayerMovement
 Player_Object<|-- MainCamera
-EnemyWalk_Object<|--EnemyController
-EnemyFly_Object<|--EnemyController
-EnemyTurret_Object<|--EnemyController
+WalkingEnemy_Object<|--EnemyController
+FlyingEnemy_Object<|--EnemyController
+TurretEnemy_Object<|--EnemyController
 Player_Object<|--PlayerCamera_Object
 
 
-EnemyWalk_Object<--Spawner_Object: spawn
-EnemyFly_Object<--Spawner_Object: spawn
-EnemyTurret_Object<--Spawner_Object: spawn
-EnemyWalk_Object<-->PlayerController: attack
-EnemyFly_Object<-->PlayerController: attack
-EnemyTurret_Object<-->PlayerController: attack
+WalkingEnemy_Object<--Spawner_Object: spawn
+FlyingEnemy_Object<--Spawner_Object: spawn
+TurretEnemy_Object<--Spawner_Object: spawn
+WalkingEnemy_Object<-->PlayerController: attack
+FlyingEnemy_Object<-->PlayerController: attack
+TurretEnemy_Object<-->PlayerController: attack
 PlayerMovement<--Input
 PlayerMovement-->PlayerCamera_Object: rotate
 ```
