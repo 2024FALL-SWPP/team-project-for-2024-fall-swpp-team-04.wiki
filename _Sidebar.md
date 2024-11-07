@@ -2,7 +2,10 @@
 
 ## 제출용 :page_facing_up:
 * [Project Proposal][projectProposal]
+### Sprint 1
 * [스프린트 1 계획 회의 보고서][sprint1Report]
+* [일별 태스크 진행 요약]
+* [스프린트 회고 회의 보고서]
 ## 대외비 :warning:
 * [Class Diagram][classDiagram]
 * [Parameter][parameter]
