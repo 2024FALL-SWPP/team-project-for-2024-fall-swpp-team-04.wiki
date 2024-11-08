@@ -32,18 +32,17 @@ class Spawner_Object
 class MainCamera
 class PlayerCamera_Object
 
-%% 플레이어 관련 연결
+%% 플레이어
 Player_Object <|-- PlayerController
 Player_Object <|-- PlayerMovement
-Player_Object <|-- MainCamera
 Player_Object <|-- PlayerCamera_Object
 
-%% 적 관련 연결
+%% 적
 WalkingEnemy_Object <|-- EnemyController
 FlyingEnemy_Object <|-- EnemyController
 TurretEnemy_Object <|-- EnemyController
 
-%% 스포너와 적 생성 관계
+%% 스포너와 적 생성
 Spawner_Object --|> WalkingEnemy_Object : spawn
 Spawner_Object --|> FlyingEnemy_Object : spawn
 Spawner_Object --|> TurretEnemy_Object : spawn
@@ -53,8 +52,9 @@ WalkingEnemy_Object --> PlayerController : attack
 FlyingEnemy_Object --> PlayerController : attack
 TurretEnemy_Object --> PlayerController : attack
 
-%% 기타 연결
+%% 기타
 PlayerMovement <-- Input
 PlayerMovement --> PlayerCamera_Object : rotate
+PlayerCamera_Object <|-- MainCamera
 
 ```
