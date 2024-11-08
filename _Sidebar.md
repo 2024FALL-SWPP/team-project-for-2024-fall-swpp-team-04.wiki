@@ -18,3 +18,4 @@
 [parameter]: https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-04/wiki/%ED%8C%8C%EB%9D%BC%EB%AF%B8%ED%84%B0
 [sprint1Tasks]: https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-04/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-1-%EC%9D%BC%EB%B3%84-%ED%83%9C%EC%8A%A4%ED%81%AC-%EC%A7%84%ED%96%89-%EC%9A%94%EC%95%BD
 [sprint1retrospect]: https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-04/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-1-%ED%9A%8C%EA%B3%A0-%ED%9A%8C%EC%9D%98-%EB%B3%B4%EA%B3%A0%EC%84%9C
+[sprint2Report] : https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-04/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-2-%EA%B3%84%ED%9A%8D-%ED%9A%8C%EC%9D%98-%EB%B3%B4%EA%B3%A0%EC%84%9C
