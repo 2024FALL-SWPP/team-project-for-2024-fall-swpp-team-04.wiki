@@ -11,38 +11,50 @@ class Player_Object
 class WalkingEnemy_Object
 class FlyingEnemy_Object
 class TurretEnemy_Object
-class PlayerMovement
-    PlayerMovement : -HandleInput()
-    PlayerMovement : -SpeedControl()
-    PlayerMovement : -MovePlayer()
-    PlayerMovement : -Jump()
-class PlayerController
-    PlayerController : +OnHit()
-    PlayerController : +PlayerMovement
-		
-class EnemyController
-    EnemyController: +int health
-    EnemyController : +OnHit()
-		
-%%class GameManager
-		
+
+class PlayerMovement {
+    -HandleInput()
+    -SpeedControl()
+    -MovePlayer()
+    -Jump()
+}
+
+class PlayerController {
+    +OnHit()
+}
+
+class EnemyController {
+    +int health
+    +OnHit()
+}
+
 class Spawner_Object
-		
+class MainCamera
+class PlayerCamera_Object
+
+%% 플레이어 관련 연결
 Player_Object <|-- PlayerController
 Player_Object <|-- PlayerMovement
-Player_Object<|-- MainCamera
-WalkingEnemy_Object<|--EnemyController
-FlyingEnemy_Object<|--EnemyController
-TurretEnemy_Object<|--EnemyController
-Player_Object<|--PlayerCamera_Object
+Player_Object <|-- MainCamera
+Player_Object <|-- PlayerCamera_Object
 
+%% 적 관련 연결
+WalkingEnemy_Object <|-- EnemyController
+FlyingEnemy_Object <|-- EnemyController
+TurretEnemy_Object <|-- EnemyController
 
-WalkingEnemy_Object<--Spawner_Object: spawn
-FlyingEnemy_Object<--Spawner_Object: spawn
-TurretEnemy_Object<--Spawner_Object: spawn
-WalkingEnemy_Object<-->PlayerController: attack
-FlyingEnemy_Object<-->PlayerController: attack
-TurretEnemy_Object<-->PlayerController: attack
-PlayerMovement<--Input
-PlayerMovement-->PlayerCamera_Object: rotate
+%% 스포너와 적 생성 관계
+Spawner_Object --|> WalkingEnemy_Object : spawn
+Spawner_Object --|> FlyingEnemy_Object : spawn
+Spawner_Object --|> TurretEnemy_Object : spawn
+
+%% 공격 관계
+WalkingEnemy_Object --> PlayerController : attack
+FlyingEnemy_Object --> PlayerController : attack
+TurretEnemy_Object --> PlayerController : attack
+
+%% 기타 연결
+PlayerMovement <-- Input
+PlayerMovement --> PlayerCamera_Object : rotate
+
 ```
