@@ -6,6 +6,8 @@
 * [스프린트 1 계획 회의 보고서][sprint1Report]
 * [스프린트 1 일별 태스크 진행 요약][sprint1Tasks]
 * [스프린트 1 회고 회의 보고서][sprint1retrospect]
+### Sprint 2
+* [스프린트 2 계획 회의 보고서][sprint2Report]
 ## 대외비 :warning:
 * [Class Diagram][classDiagram]
 * [Parameter][parameter]
