@@ -19,11 +19,17 @@
 - static field Instance를 read-only property로 두어 구현 (수업에서 다룬 것과 달리 getInstance() 메소드를 사용하지 않음)
 - MonoBehaviour 클래스이므로 gameObject 없이는 instance 생성이 불가능함 -> 구현도 constructor 대신 Awake()를 사용하도록 하고, 이미 Instance가 존재한다면 gameObject를 파괴
 ### factory
+<img width="229" alt="image" src="https://github.com/user-attachments/assets/324f5427-61d4-4a72-befa-3032d5abe6f5">
+<img width="527" alt="image" src="https://github.com/user-attachments/assets/78f4b239-bc20-4e72-987d-72eff37c6b6c">
+<img width="529" alt="image" src="https://github.com/user-attachments/assets/3241275b-c727-4c64-adbb-025821b72183">
+<img width="591" alt="image" src="https://github.com/user-attachments/assets/227c442b-d487-4680-9fc3-84477069d75b">
+
 - 적을 생성하는 IEnemyFactory 인터페이스를 구현함 (기존 Spawner 스크립트를 이에 맞추어 수정함)
-- IEnemyFactory를 implement하는 구체적인 class의 구현은 적 생성 조건(플레이어의 위치 참조/시간 참조)에 따라 구분함
- - 적을 생성하는 코드를 외부에서 접근하지 못하는 대신 특정 조건이 만족되면 자동으로 호출하기에 수업에서 다룬 예시와는 조금 차이가 있음 (interface에서 정의된 메소드뿐 아니라 Update() 등의 함수도 적 생성 과정에 관여함)
+- IEnemyFactory를 implement하는 구체적인 class의 구현은 적 생성 조건(플레이어의 위치 참조/타이머 설정 등)에 따라 구분함
+- interface에서 정의된 메소드 SpawnEnemy()뿐 아니라 FixedUpdate() 등의 함수도 적 생성 과정에 관여함
+- new() 대신 Instantiate()를 사용하기에 적 생성 메소드는 반환형이 void로 정의됨 (interface에서 생성물의 종류를 강제하지 못함)
 - IEnemyFactory의 기능은 적의 종류에 의존하지 않으므로 생성할 적 프리팹을 [SerializeField]로 두어 설정함 (MonoBehaviour의 instance는 gameObject 없이 생성할 수 없음!)
-- Prefab은 class와 달리 interface와 같은 역할을 수행하는 것이 없으므로, Enemy tag를 달아 적을 구분하고 IEnemy interface를 상속하는 스크립트를 가진다 가정
+- Prefab은 class와 달리 interface와 같은 역할을 수행하는 것이 없으므로, Enemy tag를 달아 적을 구분하고 IEnemy interface를 상속하는 스크립트를 가진다 가정 (코드에서 강제하지는 않음)
 - 추후 기존의 코드를 수정하지 않고도 적의 종류를 추가할 수 있을 것으로 기대됨
 ### proxy
 - [추후] 로딩 화면 등을 구현한다면 proxy 패턴을 적용
