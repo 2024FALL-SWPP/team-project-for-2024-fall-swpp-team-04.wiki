@@ -1,12 +1,21 @@
 ## Design Principle
 ### single responsibility principle
 - 클래스를 기능에 따라 구분한다는 개념을 스크립트에 적용하여, 기능을 기준으로 스크립트를 나누는 대신 하나의 GameObject에 다수의 스크립트를 할당하도록 함
+<img width="233" alt="image" src="https://github.com/user-attachments/assets/793088d3-0e90-4ce1-8df3-119c22feaa43">
+
+(Player prefab; 움직임을 구현한 PlayerMovement 스크립트와 공격/스킬 사용 등을 구현한 PlayerController 스크립트가 구분됨)
 ### dependency inversion principle
+<img width="426" alt="image" src="https://github.com/user-attachments/assets/59ef2aa9-438d-4824-baca-86821207a519">
+<img width="151" alt="image" src="https://github.com/user-attachments/assets/dafed4b2-b054-4bfc-9036-2ecd9d36802c">
+
 - 적 피격 등과 관련된 (적 전 종류에 적용되는 범용적인) 코드를 IEnemy 인터페이스로 옮겨 플레이어의 행동을 구현한 스크립트에서 IEnemy만을 대상으로 둘 수 있게 함 
 - 추후 기존의 코드를 수정하지 않고도 적의 종류를 추가할 수 있을 것으로 기대됨
 ## Design Pattern
 ### singleton
 - GameManager, UIManager
+<img width="350" alt="image" src="https://github.com/user-attachments/assets/ddcbcefb-d71e-4838-ab19-8ffd6e2aec16">
+<img width="311" alt="image" src="https://github.com/user-attachments/assets/a079b5c2-2d76-4e18-aa3a-984df97bc84a">
+
 - static field Instance를 read-only property로 두어 구현 (수업에서 다룬 것과 달리 getInstance() 메소드를 사용하지 않음)
 - MonoBehaviour 클래스이므로 gameObject 없이는 instance 생성이 불가능함 -> 구현도 constructor 대신 Awake()를 사용하도록 하고, 이미 Instance가 존재한다면 gameObject를 파괴
 ### factory
