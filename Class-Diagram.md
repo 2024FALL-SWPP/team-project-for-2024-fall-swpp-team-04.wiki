@@ -105,7 +105,10 @@ TurretEnemy_Object <--> Player_Object : attack
 %% 스포너 관련 클래스
 class Spawner_Object
 class Spawner
-class DelayedSpawner
+class DelayedSpawner {
+    + SetTimer()
+}
+
 class DistanceSpawner
 class IEnemyFactory {
     <<interface>>
