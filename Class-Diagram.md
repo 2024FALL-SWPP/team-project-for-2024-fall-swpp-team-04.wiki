@@ -2,40 +2,111 @@ Class diagram이지만 GameObject 위주로 정리하려고 합니다.
 
 private으로 정의된 field와 초기화/할당만을 위해 public으로 설정한 field는 생략합니다.
 
-상속을 지양하기로 했으므로 화살표의 종류는 ‘상호작용’의 ←와 ‘가지고 있음’의 <|-로 통일하겠습니다.
+상속을 지양하기로 했으므로 화살표의 종류는 ‘상호작용’의 ←와 ‘가지고 있음’의 <|-, '인터페이스 구현'은 ..|>으로 통일하겠습니다.
 
 <플레이어 이동 & 적 상호작용>
 ```mermaid
 classDiagram
+
+%% 플레이어 관련 클래스
 class Player_Object
-class WalkingEnemy_Object
-class FlyingEnemy_Object
-class TurretEnemy_Object
-
 class PlayerMovement {
-    -HandleInput()
-    -SpeedControl()
-    -MovePlayer()
-    -Jump()
+    - HandleInput()
+    - ControlSpeed()
+    - MovePlayer()
+    - Jump()
+    - GroundCheck()
+    - HandleDrag()
+    - OnDrawnGizmosSelected()
 }
-
 class PlayerController {
-    +OnHit()
+    - HandleButtonInput()
+    - HandleWheelInput()
+    - UpdateEnergy()
+    - Fire()
+    - Reload()
+    - Reshootable()
+    - TargetGravity()
+    - ReTargetable()
+    - GlobalGravity()
+    + OnHit()
+    + GetHPRatio()
 }
+class PlayerCamera_Object
+class MainCamera
 
-class WalkingEnemy
-class TurretEnemy
-class FlyingEnemy
+Player_Object <|-- PlayerController
+Player_Object <|-- PlayerMovement
+Player_Object <|-- PlayerCamera_Object
+PlayerMovement <-- Input
+PlayerMovement --> PlayerCamera_Object : rotate
+PlayerCamera_Object <|-- MainCamera
 
+%% 적 관련 클래스
 class IEnemy {
     <<interface>>
-    + EnemyState State
+    +EnemyState State
     + OnHit() void
     + OnDeath() void
 }
 
-class Spawner_Object
+class WalkingEnemy_Object
+class WalkingEnemy {
+    - Wander()
+    - SetRandomDirection()
+    - Chase()
+    - Attack()
+    + AttackHitCheck()
+    - OnDrawnGizmosSelected()
+}
+class FlyingEnemy_Object
+class FlyingEnemy {
+    - BeforeWander()
+    - Wander()
+    - SetRandomInterval()
+    - SetRandomDirection()
+    - RandomDirection()
+    - DetectPlayer()
+    - ChargeAndFire()
+    - FireProjectile()
+    - ChasePlayer()
+    - OnDrawnGizmosSelected()
+}
+class TurretEnemy_Object
+class TurretEnemy {
+    - RotateTurret()
+    - IsPlayerDetected()
+    - DetectPlayer()
+    - ChargeAndFire()
+    - ReChargable()
+    - FireProjectile()
+    - Alpha()
+    - Beta()
+    - Gamma()
+    - Theta()
+    - Look()
+    + ReceiveSkill()
+}
+class Projectile_Object
+class Projectile
 
+WalkingEnemy_Object <|-- WalkingEnemy
+FlyingEnemy_Object <|-- FlyingEnemy
+TurretEnemy_Object <|-- TurretEnemy
+TurretEnemy_Object <|-- Projectile_Object
+FlyingEnemy_Object <|-- Projectile_Object
+Projectile_Object <|-- Projectile
+
+WalkingEnemy ..|> IEnemy : implements
+FlyingEnemy ..|> IEnemy : implements
+TurretEnemy ..|> IEnemy : implements
+
+WalkingEnemy_Object <--> Player_Object : attack
+FlyingEnemy_Object <--> Player_Object : attack
+TurretEnemy_Object <--> Player_Object : attack
+
+%% 스포너 관련 클래스
+class Spawner_Object
 class Spawner
 class DelayedSpawner
 class DistanceSpawner
@@ -43,41 +114,6 @@ class IEnemyFactory {
     <<interface>>
     + SpawnEnemy()
 }
-
-class MainCamera
-class PlayerCamera_Object
-
-
-
-%% 플레이어
-Player_Object <|-- PlayerController
-Player_Object <|-- PlayerMovement
-Player_Object <|-- PlayerCamera_Object
-
-%% 적
-WalkingEnemy_Object <|-- WalkingEnemy
-FlyingEnemy_Object <|-- FlyingEnemy
-TurretEnemy_Object <|-- TurretEnemy
-
-WalkingEnemy ..|> IEnemy : implements
-FlyingEnemy ..|> IEnemy : implements
-TurretEnemy ..|> IEnemy : implements
-
-
-%% 스포너와 적 생성
-Spawner_Object --|> WalkingEnemy_Object : spawn
-Spawner_Object --|> FlyingEnemy_Object : spawn
-Spawner_Object --|> TurretEnemy_Object : spawn
-
-%% 공격 관계
-WalkingEnemy_Object --> PlayerController : attack
-FlyingEnemy_Object --> PlayerController : attack
-TurretEnemy_Object --> PlayerController : attack
-
-%% 기타
-PlayerMovement <-- Input
-PlayerMovement --> PlayerCamera_Object : rotate
-PlayerCamera_Object <|-- MainCamera
 
 Spawner_Object <|-- Spawner
 Spawner_Object <|-- DelayedSpawner
@@ -87,7 +123,8 @@ Spawner ..|> IEnemyFactory : implements
 DelayedSpawner ..|> IEnemyFactory : implements
 DistanceSpawner ..|> IEnemyFactory : implements
 
-
-
+Spawner_Object --|> WalkingEnemy_Object : spawn
+Spawner_Object --|> FlyingEnemy_Object : spawn
+Spawner_Object --|> TurretEnemy_Object : spawn
 
 ```
