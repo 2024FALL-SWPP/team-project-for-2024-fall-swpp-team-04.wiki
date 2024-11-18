@@ -17,7 +17,6 @@ class PlayerMovement {
     - Jump()
     - GroundCheck()
     - HandleDrag()
-    - OnDrawnGizmosSelected()
 }
 class PlayerController {
     - HandleButtonInput()
@@ -57,7 +56,6 @@ class WalkingEnemy {
     - Chase()
     - Attack()
     + AttackHitCheck()
-    - OnDrawnGizmosSelected()
 }
 class FlyingEnemy_Object
 class FlyingEnemy {
@@ -70,7 +68,6 @@ class FlyingEnemy {
     - ChargeAndFire()
     - FireProjectile()
     - ChasePlayer()
-    - OnDrawnGizmosSelected()
 }
 class TurretEnemy_Object
 class TurretEnemy {
