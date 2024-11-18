@@ -23,14 +23,31 @@ class PlayerController {
     +OnHit()
 }
 
-class EnemyController {
-    +int health
-    +OnHit()
+class WalkingEnemy
+class TurretEnemy
+class FlyingEnemy
+
+class IEnemy {
+    <<interface>>
+    + EnemyState State
+    + OnHit() void
+    + OnDeath() void
 }
 
 class Spawner_Object
+
+class Spawner
+class DelayedSpawner
+class DistanceSpawner
+class IEnemyFactory {
+    <<interface>>
+    + SpawnEnemy()
+}
+
 class MainCamera
 class PlayerCamera_Object
+
+
 
 %% 플레이어
 Player_Object <|-- PlayerController
@@ -38,9 +55,14 @@ Player_Object <|-- PlayerMovement
 Player_Object <|-- PlayerCamera_Object
 
 %% 적
-WalkingEnemy_Object <|-- EnemyController
-FlyingEnemy_Object <|-- EnemyController
-TurretEnemy_Object <|-- EnemyController
+WalkingEnemy_Object <|-- WalkingEnemy
+FlyingEnemy_Object <|-- FlyingEnemy
+TurretEnemy_Object <|-- TurretEnemy
+
+WalkingEnemy ..|> IEnemy : implements
+FlyingEnemy ..|> IEnemy : implements
+TurretEnemy ..|> IEnemy : implements
+
 
 %% 스포너와 적 생성
 Spawner_Object --|> WalkingEnemy_Object : spawn
@@ -56,5 +78,16 @@ TurretEnemy_Object --> PlayerController : attack
 PlayerMovement <-- Input
 PlayerMovement --> PlayerCamera_Object : rotate
 PlayerCamera_Object <|-- MainCamera
+
+Spawner_Object <|-- Spawner
+Spawner_Object <|-- DelayedSpawner
+Spawner_Object <|-- DistanceSpawner
+
+Spawner ..|> IEnemyFactory : implements
+DelayedSpawner ..|> IEnemyFactory : implements
+DistanceSpawner ..|> IEnemyFactory : implements
+
+
+
 
 ```
