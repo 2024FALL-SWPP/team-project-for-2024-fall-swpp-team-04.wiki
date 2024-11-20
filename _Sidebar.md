@@ -9,7 +9,7 @@
 ### Sprint 2
 * [스프린트 2 계획 회의 보고서][sprint2Report]
 ### Sprint 3
-* [스프린트 3 계획 회의 보고서][sprint2Report]
+* [스프린트 3 계획 회의 보고서][sprint3Report]
 ## 대외비 :warning:
 * [Class Diagram][classDiagram]
 * [Parameter][parameter]
