@@ -31,5 +31,14 @@
 - IEnemyFactory의 기능은 적의 종류에 의존하지 않으므로 생성할 적 프리팹을 [SerializeField]로 두어 설정함 (MonoBehaviour의 instance는 gameObject 없이 생성할 수 없음!)
 - Prefab은 class와 달리 interface와 같은 역할을 수행하는 것이 없으므로, Enemy tag를 달아 적을 구분하고 IEnemy interface를 상속하는 스크립트를 가진다 가정 (코드에서 강제하지는 않음)
 - 추후 기존의 코드를 수정하지 않고도 적의 종류를 추가할 수 있을 것으로 기대됨
-### proxy
-- [추후] 로딩 화면 등을 구현한다면 proxy 패턴을 적용
+
+### strategy
+- ISurveilStrategy
+<img width="311" alt="image" src="https://github.com/user-attachments/assets/59fec071-b3ef-4e67-b15e-2103d864472a">
+
+- turretEnemy의 전방 감시 패턴의 경로를 저장 (_surveilStrategy 필드)
+- Route(): 시간 x를 받아, 바라보아야 할 경로 위의 점을 반환 (원기둥 좌표계의 2차원 벡터로)
+- SetScale(): 경로의 가로/세로 크기를 설정
+- 현재 선형/사각형/원형의 3종류가 존재
+- 패턴의 전환이 간단함
+- 추후 경로를 추가한다면 기존 코드의 수정 없이 구현이 가능할 것으로 보임
