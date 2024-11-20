@@ -77,10 +77,6 @@ class TurretEnemy {
     - ChargeAndFire()
     - ReChargable()
     - FireProjectile()
-    - Alpha()
-    - Beta()
-    - Gamma()
-    - Theta()
     - Look()
     + ReceiveSkill()
 }
