@@ -52,6 +52,11 @@ class IEnemy {
     + OnDeath() void
 }
 
+class ISkillReceiver {
+    <<interface>>
+    + ReceiveSkill()
+}
+
 class WalkingEnemy_Object
 class WalkingEnemy {
     - Wander()
@@ -96,6 +101,10 @@ Projectile_Object <|-- Projectile
 WalkingEnemy ..|> IEnemy : implements
 FlyingEnemy ..|> IEnemy : implements
 TurretEnemy ..|> IEnemy : implements
+
+WalkingEnemy ..|> ISkillReceiver : implements
+FlyingEnemy ..|> ISkillReceiver : implements
+TurretEnemy ..|> ISkillReceiver : implements
 
 WalkingEnemy_Object <--> Player_Object : attack
 FlyingEnemy_Object <--> Player_Object : attack
