@@ -69,6 +69,11 @@ class ISurveilStrategy {
     +Class CylindricalConverter
 }
 
+class IInteractable {
+    <<interface>>
+    + Interactive()
+}
+
 class WalkingEnemy_Object
 class WalkingEnemy {
     - BeforeWander()
@@ -156,5 +161,14 @@ DistanceSpawner ..|> IEnemyFactory : implements
 Spawner_Object --|> WalkingEnemy_Object : spawn
 Spawner_Object --|> FlyingEnemy_Object : spawn
 Spawner_Object --|> TurretEnemy_Object : spawn
+
+%% 상호작용 관련 클래스
+class DoorLever
+class CoreController {
+    + RestoreCore()
+}
+
+DoorLever ..|> IInteractable : implements
+CoreController ..|> IInteractable : implements
 
 ```
