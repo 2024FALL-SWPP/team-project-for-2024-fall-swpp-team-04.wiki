@@ -47,9 +47,13 @@ PlayerCamera_Object <|-- MainCamera
 %% 적 관련 클래스
 class IEnemy {
     <<interface>>
-    +EnemyState State
-    + OnHit() void
+    +EnemyState State    
     + OnDeath() void
+}
+
+class IAttackReceiver {
+    <<interface>>
+    + OnHit() void
 }
 
 class ISkillReceiver {
@@ -112,6 +116,9 @@ Projectile_Object <|-- Projectile
 WalkingEnemy ..|> IEnemy : implements
 FlyingEnemy ..|> IEnemy : implements
 TurretEnemy ..|> IEnemy : implements
+
+WalkingEnemy ..|> IAttackReceiver : implements
+FlyingEnemy ..|> IAttackReceiver : implements
 
 FlyingEnemy ..|> ISkillReceiver : implements
 TurretEnemy ..|> ISkillReceiver : implements
