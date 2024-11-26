@@ -102,7 +102,6 @@ WalkingEnemy ..|> IEnemy : implements
 FlyingEnemy ..|> IEnemy : implements
 TurretEnemy ..|> IEnemy : implements
 
-WalkingEnemy ..|> ISkillReceiver : implements
 FlyingEnemy ..|> ISkillReceiver : implements
 TurretEnemy ..|> ISkillReceiver : implements
 
