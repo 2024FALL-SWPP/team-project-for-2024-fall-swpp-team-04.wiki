@@ -116,7 +116,7 @@ TurretEnemy ..|> IEnemy : implements
 FlyingEnemy ..|> ISkillReceiver : implements
 TurretEnemy ..|> ISkillReceiver : implements
 
-TurretEnemy -> ISurveilStrategy
+TurretEnemy <--> ISurveilStrategy
 
 WalkingEnemy_Object <--> Player_Object : attack
 FlyingEnemy_Object <--> Player_Object : attack
