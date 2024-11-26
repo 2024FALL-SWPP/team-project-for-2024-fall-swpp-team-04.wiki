@@ -64,6 +64,7 @@ class WalkingEnemy {
     - Chase()
     - Attack()
     + AttackHitCheck()
+    + Follow()
 }
 class FlyingEnemy_Object
 class FlyingEnemy {
@@ -73,20 +74,19 @@ class FlyingEnemy {
     - SetRandomDirection()
     - RandomDirection()
     - DetectPlayer()
-    - ChargeAndFire()
     - FireProjectile()
     - ChasePlayer()
 }
 class TurretEnemy_Object
 class TurretEnemy {
-    - RotateTurret()
     - IsPlayerDetected()
     - DetectPlayer()
     - ChargeAndFire()
     - ReChargable()
     - FireProjectile()
     - Look()
-    + ReceiveSkill()
+    - LookHorizontal()
+    - LookVertical()
 }
 class Projectile_Object
 class Projectile
