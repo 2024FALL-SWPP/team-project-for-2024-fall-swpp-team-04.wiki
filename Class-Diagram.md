@@ -29,6 +29,7 @@ class PlayerController {
     - ReTargetable()
     - GlobalGravity()
     + OnHit()
+    + CheckInteractive()
     + GetHPRatio()
     + GetEnergyRatio()
 
