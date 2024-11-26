@@ -71,11 +71,14 @@ class ISurveilStrategy {
 
 class WalkingEnemy_Object
 class WalkingEnemy {
+    - BeforeWander()
     - Wander()
+    - SetRandomInterval
     - SetRandomDirection()
     - Chase()
     - Attack()
     + AttackHitCheck()
+    - SetAttackSuccess
     - Follow()
 }
 class FlyingEnemy_Object
