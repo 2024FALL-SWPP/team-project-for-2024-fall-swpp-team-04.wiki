@@ -74,6 +74,11 @@ class IInteractable {
     + Interactive()
 }
 
+class IDoor {
+    <<interface>>
+    + Open()
+}
+
 class WalkingEnemy_Object
 class WalkingEnemy {
     - BeforeWander()
@@ -170,5 +175,9 @@ class CoreController {
 
 DoorLever ..|> IInteractable : implements
 CoreController ..|> IInteractable : implements
+
+%% 문 관련 클래스
+class Door_Vert
+class Door_2
 
 ```
