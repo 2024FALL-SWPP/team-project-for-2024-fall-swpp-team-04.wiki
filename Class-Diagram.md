@@ -180,4 +180,7 @@ CoreController ..|> IInteractable : implements
 class Door_Vert
 class Door_2
 
+Door_Vert ..|> IDoor : implements
+Door_2 ..|> IDoor : implements
+
 ```
