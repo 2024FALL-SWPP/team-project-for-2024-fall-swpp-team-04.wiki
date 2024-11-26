@@ -54,8 +54,15 @@ class IEnemy {
 
 class ISkillReceiver {
     <<interface>>
-    +Class ComponentSkillReceiver
     + ReceiveSkill()
+}
+
+class ISurveilStrategy {
+    <<interface>>
+    +Class LinearSurveil
+    +Class CircularSurveil
+    +Class RectangularSurveil
+    +Class CylindricalConverter
 }
 
 class WalkingEnemy_Object
@@ -81,6 +88,8 @@ class FlyingEnemy {
 }
 class TurretEnemy_Object
 class TurretEnemy {
+    - BeforeSurveil()
+    - Surveil()
     - IsPlayerDetected()
     - DetectPlayer()
     - ChargeAndFire()
@@ -106,6 +115,8 @@ TurretEnemy ..|> IEnemy : implements
 
 FlyingEnemy ..|> ISkillReceiver : implements
 TurretEnemy ..|> ISkillReceiver : implements
+
+TurretEnemy -> ISurveilStrategy
 
 WalkingEnemy_Object <--> Player_Object : attack
 FlyingEnemy_Object <--> Player_Object : attack
