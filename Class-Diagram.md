@@ -64,7 +64,7 @@ class WalkingEnemy {
     - Chase()
     - Attack()
     + AttackHitCheck()
-    + Follow()
+    - Follow()
 }
 class FlyingEnemy_Object
 class FlyingEnemy {
@@ -74,6 +74,7 @@ class FlyingEnemy {
     - SetRandomDirection()
     - RandomDirection()
     - DetectPlayer()
+    - ChargeAndFire()
     - FireProjectile()
     - ChasePlayer()
 }
