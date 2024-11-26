@@ -30,6 +30,8 @@ class PlayerController {
     - GlobalGravity()
     + OnHit()
     + GetHPRatio()
+    + GetEnergyRatio()
+
 }
 class PlayerCamera_Object
 class MainCamera
