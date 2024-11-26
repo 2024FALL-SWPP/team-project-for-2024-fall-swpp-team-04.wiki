@@ -54,6 +54,7 @@ class IEnemy {
 
 class ISkillReceiver {
     <<interface>>
+    +Class ComponentSkillReceiver
     + ReceiveSkill()
 }
 
