@@ -77,6 +77,7 @@ class IInteractable {
 class IDoor {
     <<interface>>
     + Open()
+    + Close()
 }
 
 class WalkingEnemy_Object
@@ -179,8 +180,10 @@ CoreController ..|> IInteractable : implements
 %% 문 관련 클래스
 class Door_Vert
 class Door_2
+class Door_Boss
 
 Door_Vert ..|> IDoor : implements
 Door_2 ..|> IDoor : implements
+Door_Boss ..|> IDoor : implements
 
 ```
