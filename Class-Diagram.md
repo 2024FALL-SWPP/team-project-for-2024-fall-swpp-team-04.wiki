@@ -123,6 +123,7 @@ class TurretEnemy {
     - Look()
     - LookHorizontal()
     - LookVertical()
+    + SetSurveilStrategy()
 }
 class Projectile_Object
 class Projectile
