@@ -36,6 +36,11 @@ class PlayerController {
 }
 class PlayerCamera_Object
 class MainCamera
+class GunMovement {
+    - StopMovementSway()
+    - HideGunOnReload()
+    - HideGunOnSkill()
+}
 
 Player_Object <|-- PlayerController
 Player_Object <|-- PlayerMovement
@@ -43,6 +48,8 @@ Player_Object <|-- PlayerCamera_Object
 PlayerMovement <-- Input
 PlayerMovement --> PlayerCamera_Object : rotate
 PlayerCamera_Object <|-- MainCamera
+PlayerCamera_Object <|-- Gun_Object
+Gun_Object <|-- GunMovement
 
 %% 적 관련 클래스
 class IEnemy {
