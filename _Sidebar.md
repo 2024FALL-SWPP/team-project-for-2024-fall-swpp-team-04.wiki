@@ -12,6 +12,7 @@
 * [스프린트 2 회고 회의 보고서][sprint2retrospect]
 ### Sprint 3
 * [스프린트 3 계획 회의 보고서][sprint3Report]
+* [스프린트 3 일별 태스크 진행 요약][sprint3Tasks]
 * [스프린트 3 회고 회의 보고서][sprint3retrospect]
 ### Sprint 4
 * [스프린트 4 계획 회의 보고서][sprint4Report]
