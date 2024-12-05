@@ -184,6 +184,7 @@ class CoreController {
 
 DoorLever ..|> IInteractable : implements
 CoreController ..|> IInteractable : implements
+CoreInteraction ..|> IInteractable : implements
 
 %% 문 관련 클래스
 class Door_Vert
