@@ -21,6 +21,7 @@
 * [Parameter][parameter]
 * [Design Pattern][designPattern]
 * [State Transition][stateTransition]
+* [Testing][testing]
 ## 기타 회의 기록
 * [스프린트 3 회의 기록][sprint3Documents]
 
