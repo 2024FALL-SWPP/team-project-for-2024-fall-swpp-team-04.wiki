@@ -46,3 +46,4 @@
 [parameter]: https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-04/wiki/%ED%8C%8C%EB%9D%BC%EB%AF%B8%ED%84%B0
 [designPattern]: https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-04/wiki/Design-Pattern
 [stateTransition]: https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-04/wiki/State-Transition
+[testing]: https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-04/wiki/Testing
