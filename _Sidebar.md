@@ -17,6 +17,8 @@
 ### Sprint 4
 * [스프린트 4 계획 회의 보고서][sprint4Report]
 * [사운드 에셋 조사 현황][soundAssets]
+* [스프린트 4 정기 회의 보고서(12/09)][sprint4Report1209]
+* [스프린트 4 정기 회의 보고서(12/11)][sprint4Report1211]
 ## 대외비 :warning:
 * [Class Diagram][classDiagram]
 * [Parameter][parameter]
