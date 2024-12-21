@@ -20,7 +20,7 @@
 * [스프린트 4 정기 회의 보고서(12/09)][sprint4Report1209]
 * [스프린트 4 정기 회의 보고서(12/11)][sprint4Report1211]
 * [스프린트 4 정기 회의 보고서(12/16)][sprint4Report1216]
-* [스프린트 4 회고 회의 보고서(12/19)][sprint4retrospect]
+* [스프린트 4 회고 회의 보고서][sprint4retrospect]
 ## 대외비 :warning:
 * [Class Diagram][classDiagram]
 * [Parameter][parameter]
@@ -50,7 +50,7 @@
 [sprint4Report1209]: https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-04/wiki/스프린트-4-정기-회의-보고서(12-09)
 [sprint4Report1211]: https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-04/wiki/스프린트-4-정기-회의-보고서(12-11)
 [sprint4Report1216]: https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-04/wiki/스프린트-4-정기-회의-보고서(12-16)
-[sprint4retrospect]: https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-04/wiki/스프린트-4-회고-회의-보고서(12-19)
+[sprint4retrospect]: [https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-04/wiki/스프린트-4-회고-회의-보고서(12-19)](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-04.wiki.git)
 
 [classDiagram]: https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-04/wiki/Class-Diagram
 [parameter]: https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-04/wiki/%ED%8C%8C%EB%9D%BC%EB%AF%B8%ED%84%B0
