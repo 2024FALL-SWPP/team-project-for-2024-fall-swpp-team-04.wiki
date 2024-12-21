@@ -20,6 +20,7 @@
 * [스프린트 4 정기 회의 보고서(12/09)][sprint4Report1209]
 * [스프린트 4 정기 회의 보고서(12/11)][sprint4Report1211]
 * [스프린트 4 정기 회의 보고서(12/16)][sprint4Report1216]
+* [스프린트 4 일별 태스크 진행 요약][sprint4Tasks]
 * [스프린트 4 회고 회의 보고서][sprint4retrospect]
 ## 대외비 :warning:
 * [Class Diagram][classDiagram]
@@ -50,6 +51,7 @@
 [sprint4Report1209]: https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-04/wiki/스프린트-4-정기-회의-보고서(12-09)
 [sprint4Report1211]: https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-04/wiki/스프린트-4-정기-회의-보고서(12-11)
 [sprint4Report1216]: https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-04/wiki/스프린트-4-정기-회의-보고서(12-16)
+[sprint4Tasks]: https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-04/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-3-%EC%9D%BC%EB%B3%84-%ED%83%9C%EC%8A%A4%ED%81%AC-%EC%A7%84%ED%96%89-%EC%9A%94%EC%95%BD
 [sprint4retrospect]: https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-04/wiki/스프린트-4-회고-회의-보고서
 
 [classDiagram]: https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-04/wiki/Class-Diagram
